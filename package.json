@@ -1,0 +1,33 @@
+{
+  "name": "repo",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://x-access-token:eyJ0eXAiOiJKV1QiLCJraWQiOiJwRFpsK3MrTmZBTVBCeExqdXlka0dYK2JYV01xbFprc1U1RW1DUE1mQXVnIiwiYWxnIjoiSFMyNTYifQ.eyJzY29wZSI6InJlcG86NzM5YzJiMDQtNWVjNi00ODEyLWI4YTctYTUzNGRiNzYyOGNiOndyaXRlIiwicmVwb19zbHVnIjoidGhlamFua2FzZW50L2x1bWlub3VzLWxvbmdtYS04YzZmYmUiLCJleHAiOjE3OTU1MjkzNDksImlhdCI6MTc5NTUyNTc0OX0.0bR3LTKQ5H3j1h-M4tU7i7LVQ4WuFrTrdYPiuqzV1Ic@hgit.services-prod.nsvcs.net/thejankasent/luminous-longma-8c6fbe.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@netlify/database": "^2.0.4",
+    "@netlify/server": "^0.1.6",
+    "cors": "^2.8.6",
+    "drizzle-orm": "^1.0.0-beta.22",
+    "express": "^5.3.0",
+    "ws": "^8.23.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.6",
+    "@types/ws": "^8.18.2",
+    "drizzle-kit": "^1.0.0-beta.22",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}
